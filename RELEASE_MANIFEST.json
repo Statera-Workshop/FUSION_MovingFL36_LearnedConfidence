@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "w3v3_sensconf_model.pth",
+      "run": "w3v3_sensconf",
+      "sha256": "f7fbd458cfb2a399e4b9dbafdc24a6dcd0a31c1ce8870e5515999c97e3ee22f3",
+      "bytes": 357634
+    }
+  ]
+}
