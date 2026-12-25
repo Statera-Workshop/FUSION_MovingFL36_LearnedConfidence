@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| Learned_Sensor_Confidence | M02 state_spatial.sensor_alignment_fusion | supervised | from_scratch | pass | 1.000 mean over 4 seeds (range 1.000 - 1.000) |
+| Learned_Sensor_Confidence | M02 state_spatial.sensor_alignment_fusion | supervised | from_scratch | pass | 1.000 mean over 12 seeds (range 1.000 - 1.000) |
 
 ## Method
 
@@ -24,6 +24,14 @@ Paper: heteroscedastic / learned confidence, e.g. Kendall & Gal, What Uncertaint
 | w3v3_sensconf_s778 | 778 | pass | auroc_corrupt_sensor_min | 1.000 | 0.514 -> 0.277 | 0.03 | steps=3000, peak_vram_gb=0.050 |
 | w3v3_sensconf_s779 | 779 | pass | auroc_corrupt_sensor_min | 1.000 | 0.537 -> 0.271 | 0.02 | steps=3000, peak_vram_gb=0.050 |
 | w3v3_sensconf_s780 | 780 | pass | auroc_corrupt_sensor_min | 1.000 | 0.542 -> 0.275 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s781 | 781 | pass | auroc_corrupt_sensor_min | 1.000 | 0.567 -> 0.277 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s782 | 782 | pass | auroc_corrupt_sensor_min | 1.000 | 0.553 -> 0.281 | 0.03 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s783 | 783 | pass | auroc_corrupt_sensor_min | 1.000 | 0.569 -> 0.278 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s784 | 784 | pass | auroc_corrupt_sensor_min | 1.000 | 0.535 -> 0.274 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s785 | 785 | pass | auroc_corrupt_sensor_min | 1.000 | 0.528 -> 0.277 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s786 | 786 | pass | auroc_corrupt_sensor_min | 1.000 | 0.527 -> 0.269 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s787 | 787 | pass | auroc_corrupt_sensor_min | 1.000 | 0.537 -> 0.277 | 0.02 | steps=3000, peak_vram_gb=0.050 |
+| w3v3_sensconf_s788 | 788 | pass | auroc_corrupt_sensor_min | 1.000 | 0.532 -> 0.274 | 0.02 | steps=3000, peak_vram_gb=0.050 |
 
 Reference - v2: time budget (converged inside the first 10 %):
 
